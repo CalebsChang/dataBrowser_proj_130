@@ -101,7 +101,7 @@ Uploaded marathon images are stored in the `uploads/` directory on the server. T
 The application supports JPG, PNG, GIF, and WEBP image formats, with a maximum upload size of 5 MB.
 
 ## Author
-
+Caleb Swm Chang
 Developed as part of CSCI 130.
 
 ## Project Status
