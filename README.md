@@ -102,6 +102,7 @@ The application supports JPG, PNG, GIF, and WEBP image formats, with a maximum u
 
 ## Author
 Caleb Swm Chang
+
 Developed as part of CSCI 130.
 
 ## Project Status
